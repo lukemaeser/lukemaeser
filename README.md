@@ -1,44 +1,67 @@
-# 🕹️ Luke Maeser
+# Hi, I’m Luke Maeser
 
-**`Technical Designer`**  
-🎮 Gameplay Systems • AI Scripting • Player Mechanics
+**Software Developer | C#/.NET | APIs | SQL | Azure | Unity/XR**
 
----
+I build software, backend tools, and interactive systems with a focus on clean structure, debugging, documentation, and shippable project work.
 
-Hi! I’m a Technical Designer who loves building immersive, player-driven systems. I specialize in gameplay mechanics, AI behavior, and level interactions using Unity (C#) and Unreal Engine (Blueprint & C++). With a Master's in Game Design and hands-on experience across multiple engines, I enjoy bridging design and code to create mechanics that feel great to play.
+My background combines C#/.NET API development, SQL-backed applications, Unity gameplay systems, QA/testing, teaching, and technical documentation. I’m especially interested in work where software systems, tools, and interactive experiences overlap such as: business software, technical product teams, Unity/XR, training/simulation, and game-adjacent technology.
 
-🖥️ [lukemaeser.com](https://www.lukemaeser.com)
+Currently, I’m building **MAZE3 PlaytestOps API**, a C#/.NET backend project for organizing Unity build, playtest, bug, and feature feedback data.
 
----
-
-## 🔗 Connect
-
-[![Portfolio](https://custom-icon-badges.demolab.com/badge/Portfolio-%23BE9620.svg?&style=for-the-badge&logo=paintbrush&logoColor=white)](https://www.lukemaeser.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lukemaeser/)
+[Portfolio](https://www.lukemaeser.com) • [LinkedIn](https://www.linkedin.com/in/lukemaeser)
 
 ---
 
-<details>
- <summary><h3>💾 Featured Repositories</h3></summary>
+## Featured Work
 
-[![Obstacle Course](https://img.shields.io/badge/Obstacle%20Course-%23333333.svg?style=for-the-badge&logoColor=white)](https://github.com/lukemaeser/ObstacleCourse) [![Watermelon Inspired Game](https://img.shields.io/badge/Watermelon%20Inspired%20Game-%23999999.svg?style=for-the-badge&logoColor=white)](https://github.com/lukemaeser/WatermelonInspiredGame)
+### MAZE3 PlaytestOps API
+**C# / ASP.NET Core Web API / EF Core / SQL Server / Azure SQL / Azure App Service / Swagger / GitHub Actions**
 
-</details>
+A cloud-hosted .NET backend API for tracking Unity builds, playtest sessions, bug reports, and feature feedback. Built to demonstrate REST API design, SQL-backed data models, EF Core, Azure deployment, Swagger documentation, logging, and repeatable CI/CD workflows.
+
+### Unity Gameplay Systems Lab
+**Unity / C# / Input System / ScriptableObjects / Debug UI**
+
+Focused Unity systems work for gameplay mechanics, interaction systems, AI behaviors, debug tools, and faster prototype iteration. This repo is meant to show how I structure small gameplay features, test behavior, and keep systems easier to tune and expand.
+
+### Real-Time 3D & Game Projects
+**Unity / Unreal Engine 5 / C# / Blueprint / C++**
+
+Selected interactive 3D, game, and simulation-style projects, including Unity builds, Unreal Engine gameplay systems, AI behavior work, training/simulation experience, and technical design documentation.
 
 ---
 
-<details>
- <summary><h3>🚀 Skills & Tools</h3></summary>
+## Focus
 
-### ✏️ Programming & Scripting:
-[![Blueprint](https://img.shields.io/badge/Blueprint-%2300599C.svg?style=for-the-badge&logo=blueprint&logoColor=white)](https://docs.unrealengine.com/) [![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/) [![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://learn.microsoft.com/en-us/cpp/)
+I want to continue growing as a C#/.NET software developer while keeping Unity and real-time 3D active as a long-term differentiator.
 
-### 🎮 Game Engines:
-[![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-%2300009C.svg?style=for-the-badge&logo=unreal-engine&logoColor=white)](https://www.unrealengine.com/) [![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
+Right now I’m building around:
 
-### 🎨 Creative Tools:
-[![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/) [![Photoshop](https://img.shields.io/badge/Photoshop-%230082CB.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=white)](https://www.adobe.com/products/photoshop.html) [![Clip Studio Paint](https://img.shields.io/badge/Clip%20Studio%20Paint-%23000000.svg?style=for-the-badge&logo=clipstudio&logoColor=white)](https://www.clipstudio.net/en/)
+- C# and object-oriented programming
+- ASP.NET Core Web API development
+- REST APIs and Swagger/OpenAPI documentation
+- SQL, EF Core, and data modeling
+- Azure App Service and Azure SQL
+- Git, GitHub, and GitHub Actions
+- Unity gameplay systems, interaction systems, AI behaviors, and lightweight developer tools
 
-### 📁 Version Control:
-[![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) [![Perforce](https://img.shields.io/badge/Perforce-%23000.svg?style=for-the-badge&logo=perforce&logoColor=white)](https://www.perforce.com/)
+---
 
-</details>
+## Background
+
+- MA in Game Design from Lindenwood University
+- BS in Information Technology from the University of Minnesota
+- Unity Certified Associate: Game Developer
+- Experience teaching Unity/C# and Scratch programming classes
+- Game QA experience with bug reports, repro steps, and regression testing
+- Unreal Engine prototype experience on EVOC Simulator, including gameplay mechanics, documentation, and source-control workflows
+
+---
+
+## Tech Stack
+
+**Languages:** C#, Python, C++, SQL  
+**Backend:** .NET, ASP.NET Core Web API, EF Core, REST APIs  
+**Cloud & DevOps:** Azure App Service, Azure SQL, GitHub Actions, CI/CD, Swagger  
+**Interactive Systems:** Unity, Unreal Engine 5, XR, gameplay systems, interaction systems, behavior trees  
+**Workflow:** Git, GitHub, Jira, Perforce, technical documentation
