@@ -1,67 +1,39 @@
 # Hi, I’m Luke Maeser
 
-**Software Developer | C#/.NET | APIs | SQL | Azure | Unity/XR**
+**Applied AI Engineer | AI Applications, Agents & Tool Integrations**
 
-I build software, backend tools, and interactive systems with a focus on clean structure, debugging, documentation, and shippable project work.
+I build and test AI applications and interactive tools. Recent work includes a Python resume review workflow, an email and calendar briefing, and hands-free Windows controls.
 
-My background combines C#/.NET API development, SQL-backed applications, Unity gameplay systems, QA/testing, teaching, and technical documentation. I’m especially interested in work where software systems, tools, and interactive experiences overlap such as: business software, technical product teams, Unity/XR, training/simulation, and game-adjacent technology.
+My public [PlayTestOps API](https://github.com/lukemaeser/maze3-playtestops-api) tracks game builds, playtests, defects and feedback. It runs locally with ASP.NET Core, EF Core and SQL Server LocalDB. The repository includes setup instructions and [sample requests](https://github.com/lukemaeser/maze3-playtestops-api/blob/main/api-tests.http).
 
-Currently, I’m building **MAZE3 PlaytestOps API**, a C#/.NET backend project for organizing Unity build, playtest, bug, and feature feedback data.
+[LinkedIn](https://www.linkedin.com/in/lukemaeser/) · [Portfolio](https://www.lukemaeser.com/)
 
-[Portfolio](https://www.lukemaeser.com) • [LinkedIn](https://www.linkedin.com/in/lukemaeser)
+## Applied AI and interaction design
 
----
+### AI-assisted job search
 
-## Featured Work
+I designed an interface for comparing roles side by side with the original postings and tested search across 15 public employer boards. In a separate Python editor, applicants can check the evidence behind a resume claim, revise the AI draft and approve a version for export. I verified that the exported PDF matched the text I approved.
 
-### MAZE3 PlaytestOps API
-**C# / ASP.NET Core Web API / EF Core / SQL Server / Azure SQL / Azure App Service / Swagger / GitHub Actions**
+I demonstrated the interactive prototype with fictional examples at the Human in the Loop Agentic AI Cohort’s Demo Day and again by invitation at an alumni session.
 
-A cloud-hosted .NET backend API for tracking Unity builds, playtest sessions, bug reports, and feature feedback. Built to demonstrate REST API design, SQL-backed data models, EF Core, Azure deployment, Swagger documentation, logging, and repeatable CI/CD workflows.
+### Chief of Staff
 
-### Unity Gameplay Systems Lab
-**Unity / C# / Input System / ScriptableObjects / Debug UI**
+How do you tell an empty calendar from a failed check? I designed a daily briefing that shows which sources it checked and flags gaps. It uses the Model Context Protocol (MCP) to connect email and calendar tools. I tested the briefing on Windows, reviewed delivered emails and checked how it handles incomplete results and duplicate sends.
 
-Focused Unity systems work for gameplay mechanics, interaction systems, AI behaviors, debug tools, and faster prototype iteration. This repo is meant to show how I structure small gameplay features, test behavior, and keep systems easier to tune and expand.
+### Talon and Tobii
 
-### Real-Time 3D & Game Projects
-**Unity / Unreal Engine 5 / C# / Blueprint / C++**
+I used Talon’s Python API to build a display that keeps three timers visible and expands on hover. I customized [Omega Mouse](https://github.com/MichaelOmegatron/Omega_Mouse) to combine eye tracking, head movement and short sounds for hands-free pointing and clicking. I mapped six voice commands to Codex in VS Code, including one that adds selected code to a chat. I defined and tested the interactions on Windows, with Codex helping implement the controls.
 
-Selected interactive 3D, game, and simulation-style projects, including Unity builds, Unreal Engine gameplay systems, AI behavior work, training/simulation experience, and technical design documentation.
+## Games and interactive work
 
----
-
-## Focus
-
-I want to continue growing as a C#/.NET software developer while keeping Unity and real-time 3D active as a long-term differentiator.
-
-Right now I’m building around:
-
-- C# and object-oriented programming
-- ASP.NET Core Web API development
-- REST APIs and Swagger/OpenAPI documentation
-- SQL, EF Core, and data modeling
-- Azure App Service and Azure SQL
-- Git, GitHub, and GitHub Actions
-- Unity gameplay systems, interaction systems, AI behaviors, and lightweight developer tools
-
----
+My [portfolio](https://www.lukemaeser.com/) and [3D demo reel](https://www.youtube.com/watch?v=FCIs7Zwyk94) show gameplay systems and interactive projects in Unity and Unreal Engine. [It Waits in the Deep](https://www.lukemaeser.com/it-waits-in-the-deep-game) is a playable Unity prototype.
 
 ## Background
 
-- MA in Game Design from Lindenwood University
-- BS in Information Technology from the University of Minnesota
+- [The Agentic AI Cohort, Certificate of Participation](https://hitl.es/certificates/HITL-C3-011), Human in the Loop, November 2026
+- MA in Game Design, Lindenwood University
+- BS in Information Technology, University of Minnesota Crookston
 - Unity Certified Associate: Game Developer
-- Experience teaching Unity/C# and Scratch programming classes
-- Game QA experience with bug reports, repro steps, and regression testing
-- Unreal Engine prototype experience on EVOC Simulator, including gameplay mechanics, documentation, and source-control workflows
-
----
-
-## Tech Stack
-
-**Languages:** C#, Python, C++, SQL  
-**Backend:** .NET, ASP.NET Core Web API, EF Core, REST APIs  
-**Cloud & DevOps:** Azure App Service, Azure SQL, GitHub Actions, CI/CD, Swagger  
-**Interactive Systems:** Unity, Unreal Engine 5, XR, gameplay systems, interaction systems, behavior trees  
-**Workflow:** Git, GitHub, Jira, Perforce, technical documentation
+- Taught Unity, C# and Scratch in live programming classes
+- Tested multiplayer games, documented reproducible bugs and ran regression checks
+- Contributed gameplay mechanics and documentation to the EVOC Simulator prototype in Unreal Engine
