@@ -18,7 +18,9 @@ I demonstrated the interactive prototype with fictional examples at the Human in
 
 ### Chief of Staff
 
-How do you tell an empty calendar from a failed check? I designed a daily briefing that shows which sources it checked and flags gaps. It uses the Model Context Protocol (MCP) to connect email and calendar tools. I tested the briefing on Windows, reviewed delivered emails and checked how it handles incomplete results and duplicate sends.
+I built a scheduled Windows agent that turns email requests and calendar events into one morning briefing. Claude connects to Gmail, Google Calendar and Outlook through the Model Context Protocol (MCP).
+
+Claude identifies requests and deadlines. Python checks the results from each calendar before the briefing can say “No events.” I tested how the agent handles incomplete results and reviewed the safeguards against duplicate sends.
 
 ### Talon and Tobii
 
